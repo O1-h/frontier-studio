@@ -66,11 +66,11 @@ spec:
     kind: Deployment
     name: worker-deployment
   minReplicas: 1
-  maxReplicas: 1  # TODO: choose a bound greater than minReplicas
+  maxReplicas: 4  # TODO: choose a bound greater than minReplicas
   metrics:
   - type: Resource
     resource:
       name: cpu
       target:
         type: Utilization
-        averageUtilization: 0  # TODO: choose a positive CPU percentage
+        averageUtilization: 50  # TODO: choose a positive CPU percentage
