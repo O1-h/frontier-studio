@@ -12,3 +12,4 @@ kubeconfig*
 images/objects/
 images/sample.png
 images/local-function.json
+.DS_Store
