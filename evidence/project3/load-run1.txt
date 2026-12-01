@@ -1,0 +1,10 @@
+09:53:49 load start
+{
+  "seconds": 120,
+  "clients": 4,
+  "interval": 0.2,
+  "accepted": 2132,
+  "limited": 0,
+  "failed": 0
+}
+09:56:01 load end

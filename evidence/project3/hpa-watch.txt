@@ -1,0 +1,140 @@
+09:53:35
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     1     16m
+worker-deployment   1/1   1     1     16m
+
+09:53:50
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     1     16m
+worker-deployment   1/1   1     1     16m
+
+09:54:05
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     1     16m
+worker-deployment   1/1   1     1     16m
+
+09:54:20
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     1     16m
+worker-deployment   1/1   1     1     16m
+
+09:54:36
+worker-hpa   Deployment/worker-deployment   cpu: 36%/50%   1     4     1     17m
+worker-deployment   1/1   1     1     17m
+
+09:54:51
+worker-hpa   Deployment/worker-deployment   cpu: 263%/50%   1     4     1     17m
+worker-deployment   4/4   4     4     17m
+
+09:55:06
+worker-hpa   Deployment/worker-deployment   cpu: 264%/50%   1     4     4     17m
+worker-deployment   4/4   4     4     17m
+
+09:55:21
+worker-hpa   Deployment/worker-deployment   cpu: 246%/50%   1     4     4     17m
+worker-deployment   4/4   4     4     17m
+
+09:55:36
+worker-hpa   Deployment/worker-deployment   cpu: 87%/50%   1     4     4     18m
+worker-deployment   4/4   4     4     18m
+
+09:55:51
+worker-hpa   Deployment/worker-deployment   cpu: 59%/50%   1     4     4     18m
+worker-deployment   4/4   4     4     18m
+
+09:56:06
+worker-hpa   Deployment/worker-deployment   cpu: 91%/50%   1     4     4     18m
+worker-deployment   4/4   4     4     18m
+
+09:56:22
+worker-hpa   Deployment/worker-deployment   cpu: 76%/50%   1     4     4     18m
+worker-deployment   4/4   4     4     18m
+
+09:56:37
+worker-hpa   Deployment/worker-deployment   cpu: 59%/50%   1     4     4     19m
+worker-deployment   4/4   4     4     19m
+
+09:56:52
+worker-hpa   Deployment/worker-deployment   cpu: 25%/50%   1     4     4     19m
+worker-deployment   4/4   4     4     19m
+
+09:57:07
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     19m
+worker-deployment   4/4   4     4     19m
+
+09:57:22
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     19m
+worker-deployment   4/4   4     4     19m
+
+09:57:37
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     20m
+worker-deployment   4/4   4     4     20m
+
+09:57:53
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     20m
+worker-deployment   4/4   4     4     20m
+
+09:58:08
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     20m
+worker-deployment   4/4   4     4     20m
+
+09:58:23
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     20m
+worker-deployment   4/4   4     4     20m
+
+09:58:38
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     21m
+worker-deployment   4/4   4     4     21m
+
+09:58:53
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     21m
+worker-deployment   4/4   4     4     21m
+
+09:59:08
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     21m
+worker-deployment   4/4   4     4     21m
+
+09:59:23
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     21m
+worker-deployment   4/4   4     4     21m
+
+09:59:39
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     22m
+worker-deployment   4/4   4     4     22m
+
+09:59:54
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     22m
+worker-deployment   4/4   4     4     22m
+
+10:00:09
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     22m
+worker-deployment   4/4   4     4     22m
+
+10:00:24
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     22m
+worker-deployment   4/4   4     4     22m
+
+10:00:39
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     23m
+worker-deployment   4/4   4     4     23m
+
+10:00:54
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     23m
+worker-deployment   4/4   4     4     23m
+
+10:01:09
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     23m
+worker-deployment   4/4   4     4     23m
+
+10:01:25
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     24m
+worker-deployment   4/4   4     4     24m
+
+10:01:40
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     4     24m
+worker-deployment   2/2   2     2     24m
+
+10:01:55
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     2     24m
+worker-deployment   1/1   1     1     24m
+
+10:02:10
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1     4     1     24m
+worker-deployment   1/1   1     1     24m
+
