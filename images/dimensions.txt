@@ -1,0 +1,1 @@
+input uploads/sample.png (500, 400) -> output thumbnails/uploads/sample.png.png (128, 102) PNG

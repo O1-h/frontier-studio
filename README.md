@@ -39,3 +39,27 @@ The Milestone 1 handout in `docs/` lists the full submission. Keep failed result
 - **Dec 3–4:** Test and refine the project. Fresh verification is due Dec 4 at 11:59 PM Central.
 
 Keep `recover/` when you add the next part. See `docs/Project_3_Scaler_Cluster.pdf` for project requirements and grading.
+
+
+
+## Image function
+
+Commands for mac
+
+```bash
+python -m pip install -r requirements.txt
+python images/test_handler.py
+# Terminal A
+python -m functions_framework --source images/main.py --target scale_http --host 127.0.0.1 --port 8082
+# Terminal B
+python images/make_sample.py
+python images/upload.py images/sample.png --key uploads/sample.png
+python images/verify_local.py
+```
+
+Results:
+- Logic tests: 7 passed, IMAGE_LOGIC_OK
+- Upload response: SCALE_OK, output key thumbnails/uploads/sample.png.png
+- Dimensions: input 500×400 → output 128×102 PNG
+- `verify_local.py`: all PASSED
+- Environment: macOS, Python 3.14.10
