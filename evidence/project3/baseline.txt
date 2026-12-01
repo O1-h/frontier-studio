@@ -1,0 +1,10 @@
+Tue Dec  1 09:43:59 CST 2026
+NAME                                 CPU(cores)   MEMORY(bytes)   
+api-deployment-dcb988977-khlnm       1m           11Mi            
+api-deployment-dcb988977-tskp7       1m           11Mi            
+api-deployment-dcb988977-xw5bn       1m           11Mi            
+gateway-deployment-b6967bfb6-8w2n5   1m           4Mi             
+gateway-deployment-b6967bfb6-k624h   1m           7Mi             
+worker-deployment-7bdf77cd49-wdjhv   1m           5Mi             
+NAME         REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1         4         1          6m34s
