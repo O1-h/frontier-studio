@@ -1,5 +1,5 @@
 # Frontier Scaler Cluster (CS411 Project 3)
-
+I tried to have nice charts in several places but they wont work right in github.
 
 Environment: macOS, Docker Desktop, kind cluster `frontier-studio` (context `kind-frontier-studio`), namespace `frontier-studio`, Python venv in `.venv`.
 
