@@ -143,7 +143,7 @@ Control run with no deletion (`recovery-load.txt`): 90 s, 2 clients, 0.4 s inter
 Replacement run (`recovery-load2.txt`, `recovery-delete.txt`, `recovery-watch.txt`, `recovery-after.txt`), load 14:08:00–14:09:30:
 
 | Time | Event |
-|---|---|
+
 | 14:08:18 | deleted `worker-deployment-7bdf77cd49-fj6cn`, UID `17a42912-71b9-4dfd-a241-6992932675e0` (Ready workers 2 → 1) |
 | 14:08:18 | replacement `worker-deployment-7bdf77cd49-pm6vx` created, UID `c7d4917d-09bb-48c7-a2f6-66e16d631b83` |
 | 14:08:24 | replacement Ready (back to 2 Ready, about 6 s) |
