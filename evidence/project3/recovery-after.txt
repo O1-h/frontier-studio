@@ -1,0 +1,10 @@
+14:09:47 after replacement
+HTTP/1.1 200 OK
+Content-Type: application/json
+Date: Wed, 09 Dec 2026 20:09:47 GMT
+Content-Length: 30
+
+{"result":-512.9860409545852}
+NAME                                 UID                                    READY
+worker-deployment-7bdf77cd49-pm6vx   c7d4917d-09bb-48c7-a2f6-66e16d631b83   true
+worker-deployment-7bdf77cd49-wdjhv   9ce9bc17-89da-4f41-9e72-49b3bff8e820   true

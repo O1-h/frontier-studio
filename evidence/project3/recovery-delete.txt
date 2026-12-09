@@ -1,0 +1,2 @@
+14:08:18 deleting worker-deployment-7bdf77cd49-fj6cn uid=17a42912-71b9-4dfd-a241-6992932675e0
+pod "worker-deployment-7bdf77cd49-fj6cn" deleted from frontier-studio namespace

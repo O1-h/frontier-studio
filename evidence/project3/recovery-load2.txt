@@ -1,0 +1,10 @@
+14:08:00 recovery load start
+{
+  "seconds": 90,
+  "clients": 2,
+  "interval": 0.4,
+  "accepted": 422,
+  "limited": 0,
+  "failed": 0
+}
+14:09:30 recovery load end

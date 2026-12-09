@@ -1,0 +1,15 @@
+NAME                                             REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/worker-hpa   Deployment/worker-deployment   cpu: 1%/50%   1         4         1          8d
+
+NAME                                 READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS    IMAGES                    SELECTOR
+deployment.apps/api-deployment       3/3     3            3           8d    api-service   frontier-recover:studio   app=api-service
+deployment.apps/gateway-deployment   2/2     2            2           8d    gateway       frontier-gateway:studio   app=gateway
+deployment.apps/worker-deployment    1/1     1            1           8d    worker        frontier-worker:studio    app=worker
+
+NAME                                     READY   STATUS    RESTARTS       AGE   IP            NODE                            NOMINATED NODE   READINESS GATES
+pod/api-deployment-dcb988977-khlnm       1/1     Running   2 (124m ago)   8d    10.244.0.7    frontier-studio-control-plane   <none>           <none>
+pod/api-deployment-dcb988977-tskp7       1/1     Running   2 (124m ago)   8d    10.244.0.6    frontier-studio-control-plane   <none>           <none>
+pod/api-deployment-dcb988977-xw5bn       1/1     Running   2 (124m ago)   8d    10.244.0.2    frontier-studio-control-plane   <none>           <none>
+pod/gateway-deployment-b6967bfb6-8w2n5   1/1     Running   2 (124m ago)   8d    10.244.0.9    frontier-studio-control-plane   <none>           <none>
+pod/gateway-deployment-b6967bfb6-k624h   1/1     Running   2 (124m ago)   8d    10.244.0.10   frontier-studio-control-plane   <none>           <none>
+pod/worker-deployment-7bdf77cd49-wdjhv   1/1     Running   2 (124m ago)   8d    10.244.0.8    frontier-studio-control-plane   <none>           <none>

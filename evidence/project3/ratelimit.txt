@@ -1,0 +1,16 @@
+14:21:37 ratelimit start
+{
+  "seconds": 10,
+  "clients": 20,
+  "interval": 0.0,
+  "accepted": 239,
+  "limited": 0,
+  "failed": 0
+}
+14:21:47 after burst
+HTTP/1.1 200 OK
+Content-Type: application/json
+Date: Wed, 09 Dec 2026 20:21:47 GMT
+Content-Length: 30
+
+{"result":-512.9860409545852}
